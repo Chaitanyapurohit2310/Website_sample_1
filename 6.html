@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Video Tags in HTML</h1>
+    <nav>
+      <a href="./index.html">Back to Main Page</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <!-- First Video -->
+    <section class="video-section">
+      <div class="scroll-text">
+        <p>This is 1st Sample Downloaded Video...</p>
+      </div>
+      <video src="./vid3.mp4" width="80%" controls autoplay></video>
+      <hr>
+    </section>
+
+    <!-- Second Video -->
+    <section class="video-section">
+      <div class="scroll-text">
+        <p>This is 2nd Sample Downloaded Video...</p>
+      </div>
+      <video src="./vid4.mp4" width="80%" controls autoplay muted></video>
+      <hr>
+    </section>
+
+    <!-- Online Video via Iframe -->
+    <section class="video-section">
+      <div class="scroll-text">
+        <p>This is Sample Online Video... Imported Through I-Frame</p>
+      </div>
+      <iframe width="990" height="557" 
+        src="https://www.youtube.com/embed/1oYvVDX8eN8" 
+        title="Short Film" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" 
+        allowfullscreen>
+      </iframe>
+      <hr>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My HTML Project. All rights reserved.</p>
+    <p>Made By: Chaitanya Purohit</p>
+  </footer>
+
+</body>
+</html>
